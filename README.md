@@ -1,15 +1,11 @@
-## whoami-cli
+# whoami-cli
 
-Shows your public IP, location, ISP.
+Print your public IP, approximate location, and ISP.
 
-### Usage
-
-```
-cargo run
+```sh
+cargo run --quiet
 ```
 
-## Dependencies
-
-`reqwest`
-`serde`
-`tokio`
+Use a stable Rust toolchain with edition 2024 support. Each run makes an
+HTTPS request to ipwho.is, which receives your public IP. This is not a
+local-only tool. Failed lookups exit with status 1.
